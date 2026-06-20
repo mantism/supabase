@@ -110,7 +110,7 @@
     "@storybook/addon-essentials": "^6.4.19",
     "@storybook/addon-interactions": "^6.4.19",
     "@storybook/addon-links": "^6.4.19",
-    "@storybook/react": "^6.4.19",
+    "@storybook/react": "^10.4.6",
     "@storybook/testing-library": "^0.0.9",
     "@supabase/postgres-meta": "^0.64.4",
     "@tailwindcss/typography": "^0.5.2",
