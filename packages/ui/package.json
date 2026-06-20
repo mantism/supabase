@@ -45,7 +45,7 @@
     "tailwindcss-radix": "^1.6.0"
   },
   "devDependencies": {
-    "@storybook/react": "^6.5.16",
+    "@storybook/react": "^10.4.6",
     "storybook-dark-mode": "^2.1.1",
     "@types/common-tags": "^1.8.1",
     "@types/react": "^17.0.37",
