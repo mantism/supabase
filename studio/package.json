@@ -16,7 +16,7 @@
     "prettier:write": "prettier --write ."
   },
   "dependencies": {
-    "@graphiql/react": "^0.15.0",
+    "@graphiql/react": "^0.37.7",
     "@graphiql/toolkit": "^0.8.0",
     "@hcaptcha/react-hcaptcha": "^1.4.4",
     "@headlessui/react": "^1.4.1",
